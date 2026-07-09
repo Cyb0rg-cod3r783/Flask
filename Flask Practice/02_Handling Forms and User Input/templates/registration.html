@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    Registration form
+{% endblock %}
+
+{% block content %}
+    <h2>Registration Form</h2>
+    <form method = "POST">
+        <p>
+            <label for="username">User Name : </label>
+            <input type="text" name = "username" placeholder = "Enter your username.">
+        </p>
+        <p>
+            <label for="email">Email : </label>
+            <input type="email" name = "email" placeholder = "Enter your username.">
+        </p>
+        <p>
+            <label for="password">Password : </label>
+            <input type="password" name = "password" placeholder = "Enter your username.">
+        </p>
+        <p>
+            <label for="age">Age : </label>
+            <input type="number" name = "age" placeholder = "Enter your username.">
+        </p>
+        <p>
+            <select name="color">
+                <option value="red">Red</option>
+                <option value="blue">Blue</option>
+                <option value="green">Green</option>
+                <option value="purple">Purple</option>
+                <option value="Black">Black</option>
+            </select>
+        </p>
+        <p>
+            <input type="submit" value = "Submit Form">
+        </p>
+
+    </form>
+{% endblock %}

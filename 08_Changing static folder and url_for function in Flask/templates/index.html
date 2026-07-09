@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/assets/stylee1.css"> - to dynamically generate this url we can you the url_for function. -->
+     <link rel="stylesheet" href= "{{ url_for('static', filename = 'stylee1.css' ) }}" >
+
+     <!-- so basically url_for function is used to generate the url dynamically, it means that even if you change the static folder or the static url path, it will make the changes automatically. -->
+    <title>Static Url Path</title>
+</head>
+<body>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. A atque cum provident iure molestiae cumque. Nulla et nostrum eveniet non vero doloremque culpa quas, dolorum, optio ut perspiciatis nisi hic.
+</body>
+</html>

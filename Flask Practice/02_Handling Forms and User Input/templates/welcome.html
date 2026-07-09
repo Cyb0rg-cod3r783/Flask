@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    Welcome Page
+{% endblock %}
+
+{% block content %}
+    <h2>Welcome {{username}}!!</h2>
+    <ul>
+        <li>Name : {{username}}</li>
+        <li>Email : {{email}}</li>
+        <li>Password : ***** (hiden for security)</li>
+        <li>Age : {{age}}</li>
+        <li>Favourite Color : {{color}}</li>
+    </ul>
+{% endblock %}

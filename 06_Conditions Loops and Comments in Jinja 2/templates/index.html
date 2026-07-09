@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks of students</title>
+</head>
+<body>
+    {# This is a comment #}
+    {% for key in marks.keys() %}
+        <li>The marks of {{key}} are {{marks.get(key)}}
+    {% if marks.get(key) > 80 %}
+        <span>Good</span>
+    {% endif %}
+    </li>
+    {% endfor %}
+</body>
+</html>
